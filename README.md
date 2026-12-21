@@ -1,117 +1,72 @@
-## 👋 Hi there, I'm Stanislav! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+# Stanislav Nemchenko
 
-## 🚀 Full Stack Developer | Java Enthusiast | Lifelong Learner
-
-### 👨‍💻 About Me
-
-I am a motivated Junior Full Stack Developer with a strong background in engineering and management. My journey into IT started with a passion for logic and problem-solving.
-
-I have successfully completed comprehensive training at GoIT and built several practical web applications using MERN Stack (MongoDB, Express, React, Node.js). I am detail-oriented, responsible, and thrive in dynamic teams.
-
-🔭 I’m currently working on improving my React and Node.js skills.
-
-🌱 I’m currently learning Java and advanced TypeScript.
-
-🤝 I’m open to collaborating on open-source projects and volunteering initiatives.
-
-💬 Ask me about JavaScript, HTML/CSS, and adaptive design.
-
-⚡ Fun fact: I have a background in radio electronics and production engineering!
-
-### 🧰 Tech Stack
-
-Here are the tools and technologies I work with:
-
-Frontend
+**Fullstack, Cloud & AI Solutions Engineer** · Kharkiv, Ukraine  
+B2B E-Commerce · Next.js 16 & PostgreSQL · Vertex AI / MCP · 1C ERP & Offline-First PWA
 
 <p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white" />
+  <a href="https://fado-fiting.com.ua"><img src="https://img.shields.io/badge/Live-fado--fiting.com.ua-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="fado-fiting.com.ua" /></a>
+  <a href="https://cim.in.ua"><img src="https://img.shields.io/badge/Live-cim.in.ua-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="cim.in.ua" /></a>
+  <a href="https://www.linkedin.com/in/stanislav-nemchenko-34479623a"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:stas.buka@gmail.com"><img src="https://img.shields.io/badge/Email-stas.buka%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/stas_buka"><img src="https://img.shields.io/badge/Telegram-%40stas__buka-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
-
-Backend & Database
-
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/REST_API-FF6C37?style=flat&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/Java_(Basic)-007396?style=flat&logo=java&logoColor=white" />
-</p>
-
-Tools
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
-</p>
-
-### 💻 Featured Projects
-
--   [FullStack Notes App](https://github.com/stanislavNemch/nodejs-hw.git) This project is an educational example of a complete FullStack web application. It consists of two parts.
-    Backend (API): A Node.js server that stores data in a database, processes files, and sends emails.
-    Frontend (Client): A Next.js (React) interface through which the user interacts with the server.
-
--   [QA Pro Test Platform GoIT](https://github.com/stanislavNemch/tests-for-qa.git) – A responsive SPA for testing QA engineers, focusing on user state management and data visualization. Built using React, TypeScript, and Vite. Features include authentication, progress persistence (LocalStorage), private routing, and result charting via Recharts. Styled with CSS Modules following the Mobile First approach.
-
--   [Questify (React+TypeScript)](https://github.com/stanislavNemch/questify-pet-project-test.git) – A gamified task management SPA designed to boost productivity through Tasks and Challenges. Built with React, TypeScript, and Vite, utilizing TanStack Query for efficient server state management and caching. Features include full CRUD operations, time-based task grouping, complex form validation with Formik & Yup, and a fully responsive UI styled with CSS Modules.
-
--   [NoteHub (Next.js with Full Authentication)](https://github.com/stanislavNemch/09-auth.git) – A secure note management application built with Next.js 15 (App Router) and React 19. Features robust architecture with public/private route separation protected by Middleware and HTTP-only cookie authentication. State management leverages Zustand for client state and TanStack Query for server data syncing. Forms are handled via Formik, with a responsive UI styled using CSS Modules.
-
--   [Team Project "Mebleria"](https://github.com/stanislavNemch/project-nobug-nocry.git) – A responsive landing page for a furniture store developed in a team (Role: Team Lead). Features include a dynamic product catalog with filtering, sliders for products and reviews (Swiper.js), an FAQ accordion, and order placement modals. Built with HTML5, CSS3, JavaScript, and Vite. Utilizes Axios for API interaction and iziToast for notifications.
-
--   [Weather App](https://github.com/stanislavNemch/weather-app.git) – An interactive weather dashboard featuring dynamic content and data visualization. Built with Vanilla JavaScript (ES6+) and Vite. Integrates OpenWeatherMap API for forecasts and Pixabay API for adaptive background imagery. Features interactive statistical charts via Chart.js, city search with favorites persistence (LocalStorage), and iziToast notifications.
-
--   [Team project WatchCharm](https://github.com/stanislavNemch/work-project-html-css.git) – A responsive website developed in a team using HTML5, CSS3, and JavaScript, bundled with Vite. Implemented with a Mobile First approach using PostCSS. Utilized Git for version control (branching, merging, conflict resolution) and Trello for Agile task management and team collaboration.
-
-### 🗣️ Languages
-
-![English](https://img.shields.io/badge/English-A2-orange?style=flat-square)
-
-![Ukrainian](https://img.shields.io/badge/Ukrainian-Native-yellow?style=flat-square)
-
-### 📫 How to reach me:
-<p>
-<img src="https://img.shields.io/badge/Location-Kharkiv-blue?style=flat&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/Ukraine-%F0%9F%87%BA%F0%9F%87%A6-0057B7?style=flat" />
-</p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/stanislav-nemchenko-34479623a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:stas.buka@gmail.com) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/stas_buka)
-
-### 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=stanislavNemch&theme=darcula&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=stanislavNemch&theme=darcula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=stanislavNemch&theme=darcula&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### 🗂 Language statistics
-
-![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=stanislavNemch&theme=dracula)
-![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=stanislavNemch&theme=dracula)
-
-### 🏆 Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=stanislavNemch&theme=onedark&margin-w=10&margin-h=10&row=1)](https://github.com/ryo-ma/github-profile-trophy)
-
-### 📈 Activity schedule
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=stanislavNemch&theme=github-dark)
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-
-![](https://github-contributor-stats.vercel.app/api?username=stanislavNemch&theme=radical&combine_all_yearly_contributions=true&limit=5)
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=stanislavNemch&icon=4&color=0)](https://visitcount.itsvg.in)
+### About
+
+Software engineer (M.Sc. in Automated Systems Software, KNURE) with 14+ years of running a B2B/B2C distribution business and owning its IT infrastructure end-to-end. I design and ship production web portals, ERP integrations, offline-first mobile PWAs, and practical AI tooling — with a strong focus on security, cloud cost control (FinOps), and reliability under real operational load.
+
+> **Note on repositories:** Source code for my commercial B2B/B2C production systems is kept private for security and NDA reasons. Live commercial deployments are listed below alongside public repositories that serve as open code samples.
+
+---
+
+### Production Systems *(Private Repositories)*
+
+| System | Scope & Architecture | Key Measurable Outcomes |
+| :--- | :--- | :--- |
+| **[fado-fiting.com.ua](https://fado-fiting.com.ua)**<br/>*B2B/B2C E-Commerce & Client Portal* | Next.js 16, React 19, TypeScript, Firestore, Upstash Redis, Vertex AI Search, MCP SDK, 1C/BAF sync | Hybrid RAG assistant with server-side Anti-Hallucination SKU Guard; 34-tool operational MCP server (`fado-ops`); 6-slot Redis sync (~125k Firestore reads saved/day); mobile LCP cut from **5.1s to 1.8s** (Lighthouse A11y/BP/SEO 100); 43 Vitest + Playwright E2E tests. |
+| **[cim.in.ua](https://cim.in.ua)**<br/>*Multi-Brand Catalog (~14,000 SKU)* | Next.js 16, React 19, TypeScript, PostgreSQL 17, Prisma 7, Vercel Workflows, GCS proxy | Native PostgreSQL search & typo-correction engine (single-CTE `tsvector` + `pg_trgm` + `MATERIALIZED VIEW`, zero Algolia/Elasticsearch costs); 14-feed supplier sync cut from **15.5 min to ~3s** (`UNNEST` + advisory locks); zero-loss SEO migration of 176 legacy URLs; 42 Vitest + Playwright E2E tests. |
+| **B2B Sales Force Automation (SFA)**<br/>*Private / NDA · Field Sales Platform* | React 19 PWA + Android TWA (`minSdk 21`), IndexedDB (Dexie), PHP 8, MySQL 8, 1C 8.2 ERP | Offline-first replacement for a paid SFA suite; browser-native ECDSA P-256 cryptographic device binding; asynchronous three-tier 1C 8.2 sync without exposing ERP to the internet; 260+ automated backend AppSec tests. |
+
+**Infrastructure, Edge Security & FinOps highlights across production:**  
+Hardened Vercel WAF perimeters (verified `UA + ASN` bot allowlists, edge rate-limiting, 11–14k/day scrapers blocked before Serverless execution), image cache misses reduced ~15x, strict CSP without `unsafe-eval`, Firebase App Check Enforced, 717 GB deployment storage cleanup, and Playwright E2E preview release gates.
+
+---
+
+### Public Repositories *(Open Code Samples)*
+
+* **[ToolRent](https://tool-next-mauve.vercel.app)** — Team fullstack tool-rental platform (`Next.js`, `TypeScript`, `Node.js`, `Express`, `MongoDB`, `Zustand`, `TanStack Query`, JWT refresh auth, Swagger, Cloudinary) → [Frontend](https://github.com/KillerWBI/ToolRent) · [Backend](https://github.com/stanislavNemch/next-node-backend)
+* **[NoteHub](https://github.com/stanislavNemch/09-auth)** — Fullstack note management app with Next.js App Router, React 19, TypeScript, middleware-protected routes, HTTP-only cookie auth, Zustand, TanStack Query, and CSS Modules.
+* **[FullStack Notes App](https://github.com/stanislavNemch/nodejs-hw)** — Complete Node.js REST API + Next.js client with database persistence, authentication, file handling, and SMTP email delivery.
+* **[Questify](https://github.com/stanislavNemch/questify-pet-project-test)** — Gamified task & challenge SPA built with React, TypeScript, Vite, TanStack Query, Formik/Yup, and CSS Modules.
+* **[QA Pro Test Platform](https://github.com/stanislavNemch/tests-for-qa)** — Responsive testing SPA for QA engineers with auth, private routing, LocalStorage state persistence, and Recharts analytics (`React`, `TypeScript`, `Vite`).
+
+<details>
+<summary>Earlier frontend & team learning projects (HTML/CSS/JS, Vite)</summary>
+
+* **[Mebleria](https://github.com/stanislavNemch/project-nobug-nocry)** — Team furniture store landing page (Team Lead): catalog filtering, Swiper.js sliders, order modals (`JS`, `Vite`, `Axios`).
+* **[Weather App](https://github.com/stanislavNemch/weather-app)** — Interactive forecast dashboard with OpenWeatherMap & Pixabay APIs, Chart.js graphs, and favorites (`ES6+`, `Vite`).
+* **[WatchCharm](https://github.com/stanislavNemch/work-project-html-css)** — Mobile-first team e-commerce layout (`HTML5`, `CSS3`, `PostCSS`, `JS`, `Vite`).
+
+</details>
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Frontend & PWA** | TypeScript (`strict`), React 19, Next.js 16 (App Router, Cache Components, `proxy.ts`), Vite 8, CSS Modules, PWA / Service Workers, Android TWA, IndexedDB (Dexie), TanStack Query & Virtual, Zustand, Zod 4 |
+| **Backend, Data & ERP** | Node.js, Express, PostgreSQL 17 (Prisma 7, `pg_trgm`, `tsvector`, CTE, advisory locks), Cloud Firestore, Upstash Redis, PHP 8, MySQL 8, MongoDB, 1C/BAS 8.2 async integrations |
+| **AI & Automation** | Google Vertex AI Search (RAG + SKU Grounding), Model Context Protocol (`@modelcontextprotocol/sdk`), Gemini API, GEO (`llms.txt`) |
+| **Cloud, Security & QA** | Vercel Pro (WAF, Workflows, Schedules, FinOps), Google Cloud Storage, Firebase Auth & App Check, Strict CSP, Web Crypto API (ECDSA P-256), HMAC-SHA256, Vitest, Playwright E2E |
+
+---
+
+### Consulting & Project Focus
+
+* **B2B/B2C E-Commerce Portals** — Next.js 16 + PostgreSQL/Firebase catalogs, multi-supplier feed pipelines, zero-loss SEO migrations.
+* **Production AI & MCP Tooling** — Grounded RAG assistants with hallucination guards and custom MCP servers for catalog and ops workflows.
+* **1C/BAS ERP Integrations & Offline-First PWA** — Safe asynchronous exchange with legacy ERP systems and field-sales mobile web apps.
+* **Next.js Performance, WAF & FinOps Audits** — Core Web Vitals optimization, Vercel Firewall hardening, and cloud bill reduction.
